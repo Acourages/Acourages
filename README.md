@@ -160,15 +160,6 @@ Scripts that automate repetitive workflows and data processing.
 
 </p>
 
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Acourages/Acourages/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
 
 ---
 
