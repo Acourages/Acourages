@@ -98,7 +98,7 @@ Scripts that automate repetitive workflows and data processing.
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Acourages&theme=tokyonight&hide_border=true"/>
 
 </p>
 
