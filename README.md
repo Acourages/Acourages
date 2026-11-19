@@ -1,4 +1,4 @@
-<!-- Banner -->
+ <!-- Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Arshan%20Hosseinlar&fontSize=60&fontAlignY=40&animation=fadeIn&desc=Python%20Developer%20|%20Backend%20Developer%20|%20Automation%20Engineer&descAlignY=60" />
 </p>
@@ -49,9 +49,7 @@ class Arshan:
 ## ⚒️ Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,go,mongodb,php,js,html,css,docker,git,github,linux,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=python,go,mongodb,php,js,html,css,docker,git,github,linux,vscode" />
 </p>
 
 ---
@@ -85,11 +83,8 @@ Scripts that automate repetitive workflows and data processing.
 ## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Acourages&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acourages&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Acourages&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acourages&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -97,9 +92,7 @@ Scripts that automate repetitive workflows and data processing.
 ## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Acourages&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com?user=Acourages&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -107,9 +100,7 @@ Scripts that automate repetitive workflows and data processing.
 ## 📈 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Acourages&theme=tokyo-night&hide_border=true"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Acourages&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
@@ -117,9 +108,7 @@ Scripts that automate repetitive workflows and data processing.
 ## 🏆 GitHub Achievements
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Acourages&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Acourages&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true"/>
 </p>
 
 ---
@@ -149,23 +138,17 @@ Scripts that automate repetitive workflows and data processing.
 ## 📫 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Acourages">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/arshan-hosseinlar">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+  <a href="https://github.com/Acourages">
+    <img src="https://skillicons.dev/icons?i=github"/>
+  </a>
+  <a href="https://linkedin.com/in/arshan-hosseinlar">
+    <img src="https://skillicons.dev/icons?i=linkedin"/>
+  </a>
 </p>
-
 
 ---
 
+<!-- Binary Ocean Footer -->
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B63D3,50:242B68,100:10152D&height=150&section=footer&text=010101001010101010010101010010101&fontSize=20&fontColor=FFFFFF&animation=twinkling" width="100%" />
 </p>
-````
