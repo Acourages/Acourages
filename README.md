@@ -1,154 +1,77 @@
- <!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Arshan%20Hosseinlar&fontSize=60&fontAlignY=40&animation=fadeIn&desc=Python%20Developer%20|%20Backend%20Developer%20|%20Automation%20Engineer&descAlignY=60" />
-</p>
+<!--
+  ACORAGES PROFILE README
+  Custom SVG artwork lives in /assets.
+  Keep profile claims accurate and update the project links as projects evolve.
+-->
 
-<h1 align="center">Hey there 👋 I'm Arshan</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Python+Developer;Backend+Developer;Automation+Engineer;Telegram+Bot+Developer;Web+Administrator;Always+Building+Something+New" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Acourages">
-    <img src="https://komarev.com/ghpvc/?username=Acourages&label=Profile+Views&color=0e75b6&style=flat" />
-  </a>
-</p>
+<div align="center">
+  <img src="assets/identity.svg" alt="Acourages — building software that does the work" width="100%" />
+  <br/>
+  <a href="https://github.com/Acourages"><img src="https://img.shields.io/badge/GitHub-Acourages-102b34?style=for-the-badge&logo=github&logoColor=55e8d8" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Acourages&style=for-the-badge&color=123d45&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
 
 ---
 
-## 🚀 About Me
+## `> whoami`
 
-```python
-class Arshan:
+I'm **Arshan**, a developer interested in building practical software, backend systems, and automation tools.
 
-    def __init__(self):
-        self.name = "Arshan Hosseinlar"
-        self.role = "Backend Developer"
-        self.language = ["Python", "Go"]
-        self.database = ["MongoDB"]
-        self.interests = [
-            "Automation",
-            "Telegram Bots",
-            "Backend Development",
-            "Wordpress",
-            "Web Administration",
-            "Web Scraping"
-        ]
+I enjoy turning repetitive tasks into reliable tools, working with APIs and data, and exploring technologies that make software simpler and more useful.
 
-    def current_focus(self):
-        return [
-            "Building useful software",
-            "Learning new technologies",
-            "Writing cleaner code"
-        ]
-```
+<img src="assets/console.svg" alt="Developer terminal showing my current focus" width="100%"/>
+
+### `> current_focus`
+
+- Building useful Python tools and automation workflows.
+- Developing backend applications and working with APIs.
+- Learning and applying Go.
+- Improving software quality, documentation, and deployment workflows.
 
 ---
 
-## ⚒️ Tech Stack
+## `> tech_stack`
+
+<img src="assets/stack.svg" alt="Technology areas: Python, Go, MongoDB, Docker and Linux" width="100%"/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,mongodb,php,js,html,css,docker,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,go,mongodb,php,js,html,css,docker,git,github,linux,vscode&theme=dark" alt="Technology icons"/>
 </p>
 
 ---
 
-## 📌 Featured Projects
+## `> selected_work`
 
-### 🤖 Price Comparison Robot
+<img src="assets/projects.svg" alt="Selected project directions" width="100%"/>
 
-Compares product prices across multiple websites automatically using intelligent product matching.
+A few areas I'm actively interested in:
 
----
-
-### 🏕️ Camping Recommendation Bot
-
-Telegram bot that recommends camping places, hiking routes and outdoor equipment.
+- **[CryptoDataCollector](https://github.com/Acourages/CryptoDataCollector)** — cryptocurrency data collection and API tooling.
+- **[DEV & DIV](https://github.com/Acourages/DEV-DIV-Website)** — a web development project.
+- **[More repositories](https://github.com/Acourages?tab=repositories)** — experiments, utilities, and things I'm learning by building.
 
 ---
 
-### 🌐 Web Scrapers
+## `> github_activity`
 
-Multiple scraping tools for collecting products, prices and structured data.
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Acourages&show_icons=true&hide_border=true&bg_color=08151e&title_color=42e2d1&icon_color=42e2d1&text_color=c3d9e0&rank_icon=github" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acourages&layout=compact&hide_border=true&bg_color=08151e&title_color=42e2d1&text_color=c3d9e0" alt="Most used languages"/>
+</div>
 
----
-
-### ⚙️ Automation Tools
-
-Scripts that automate repetitive workflows and data processing.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Acourages&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acourages&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Acourages&bg_color=08151e&color=c3d9e0&line=2bdcca&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+</div>
 
 ---
 
-## 🔥 GitHub Streak
+## `> connect`
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Acourages&theme=tokyonight&hide_border=true"/>
-</p>
+- GitHub: [@Acourages](https://github.com/Acourages)
+- LinkedIn: [Arshan Hosseinlar](https://linkedin.com/in/arshan-hosseinlar)
 
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Acourages&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Acourages&theme=tokyonight&column=4&margin-w=15&margin-h=15&no-frame=true"/>
-</p>
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Python
-- Go
-- REST APIs
-- Docker
-- System Design
-- CI/CD
-
----
-
-## 💻 What I Enjoy Building
-
-- 🤖 Automation Tools
-- 🌍 Web Scrapers
-- 📊 Data Processing Pipelines
-- ⚡ Backend APIs
-- 📱 Telegram Bots
-- 🌐 Web Applications
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Acourages">
-    <img src="https://skillicons.dev/icons?i=github"/>
-  </a>
-  <a href="https://linkedin.com/in/arshan-hosseinlar">
-    <img src="https://skillicons.dev/icons?i=linkedin"/>
-  </a>
-</p>
-
----
-
-<!-- Binary Ocean Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B63D3,50:242B68,100:10152D&height=150&section=footer&text=010101001010101010010101010010101&fontSize=20&fontColor=FFFFFF&animation=twinkling" width="100%" />
-</p>
+<div align="center">
+  <sub><code>DESIGNED TO BUILD · BUILT TO LEARN · ALWAYS ITERATING</code></sub>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111b,50:0b3540,100:123d45&height=110&section=footer" width="100%" alt="Dark teal footer"/>
+</div>
